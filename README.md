@@ -3,7 +3,7 @@
 This is the official implementation of **VideoCoS** (**Video** reasoning and generation via **Co**de **S**tates).
 
 <!-- TODO(release): the arXiv and project-page links -->
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](https://arxiv.org/abs/2611.35375)  [![Project Page](https://img.shields.io/badge/Project-Page-blue)](#)  [![Demo data](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo%20data-yellow)](https://huggingface.co/datasets/Shoubin/VideoCoS-demo)
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35375.svg)](https://arxiv.org/abs/2611.35375)  [![Project Page](https://img.shields.io/badge/Project-Page-blue)](https://videocos.github.io/)  [![Demo data](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo%20data-yellow)](https://huggingface.co/datasets/Shoubin/VideoCoS-demo)
 
 ### Authors: [Shoubin Yu\*](https://yui010206.github.io/), [Daeun Lee\*](https://daeunni.github.io/), [Zun Wang](https://zunwang1.github.io/), [Han Lin](https://hl-hanlin.github.io/), [Yue Zhang](https://zhangyuejoslin.github.io/), [Mohit Bansal](https://www.cs.unc.edu/~mbansal/)
 
