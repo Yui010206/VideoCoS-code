@@ -3,7 +3,7 @@
 This is the official implementation of **VideoCoS** (**Video** reasoning and generation via **Co**de **S**tates).
 
 <!-- TODO(release): the arXiv and project-page links -->
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](#)  [![Project Page](https://img.shields.io/badge/Project-Page-blue)](#)  [![Demo data](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo%20data-yellow)](https://huggingface.co/datasets/Shoubin/VideoCoS-demo)
+[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](https://arxiv.org/abs/2611.35375)  [![Project Page](https://img.shields.io/badge/Project-Page-blue)](#)  [![Demo data](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo%20data-yellow)](https://huggingface.co/datasets/Shoubin/VideoCoS-demo)
 
 ### Authors: [Shoubin Yu\*](https://yui010206.github.io/), [Daeun Lee\*](https://daeunni.github.io/), [Zun Wang](https://zunwang1.github.io/), [Han Lin](https://hl-hanlin.github.io/), [Yue Zhang](https://zhangyuejoslin.github.io/), [Mohit Bansal](https://www.cs.unc.edu/~mbansal/)
 
@@ -178,7 +178,7 @@ The evaluation scripts are not part of this repository.
 @article{yu2026videocos,
   title   = {VideoCoS: When Do Executable World States Help Video Reasoning and Generation?},
   author  = {Yu, Shoubin and Lee, Daeun and Wang, Zun and Lin, Han and Zhang, Yue and Bansal, Mohit},
-  journal = {arXiv preprint},
+  journal = {arXiv2611.35375},
   year    = {2026}
 }
 ```
